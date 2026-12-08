@@ -1,0 +1,99 @@
+{
+  "overall_accuracy": 0.7317073170731707,
+  "binary_accuracy": 0.8861788617886179,
+  "binary_precision": 0.46153846153846156,
+  "binary_recall": 0.46153846153846156,
+  "binary_f1": 0.46153846153846156,
+  "per_class": {
+    "correct": {
+      "precision": 0.46153846153846156,
+      "recall": 0.46153846153846156,
+      "f1": 0.46153846153846156,
+      "support": 13,
+      "tp": 6,
+      "fp": 7,
+      "fn": 7
+    },
+    "elbow_flare": {
+      "precision": 0.9142857142857143,
+      "recall": 0.8205128205128205,
+      "f1": 0.8648648648648648,
+      "support": 39,
+      "tp": 32,
+      "fp": 3,
+      "fn": 7
+    },
+    "partial_rep": {
+      "precision": 0.6571428571428571,
+      "recall": 0.696969696969697,
+      "f1": 0.676470588235294,
+      "support": 33,
+      "tp": 23,
+      "fp": 12,
+      "fn": 10
+    },
+    "asymmetric": {
+      "precision": 0.8055555555555556,
+      "recall": 0.7631578947368421,
+      "f1": 0.7837837837837838,
+      "support": 38,
+      "tp": 29,
+      "fp": 7,
+      "fn": 9
+    },
+    "unknown_wrong": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0,
+      "tp": 0,
+      "fp": 4,
+      "fn": 0
+    }
+  },
+  "confusion_matrix": [
+    [
+      6,
+      0,
+      3,
+      1,
+      3
+    ],
+    [
+      3,
+      32,
+      4,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      23,
+      6,
+      0
+    ],
+    [
+      0,
+      3,
+      5,
+      29,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "class_names": [
+    "correct",
+    "elbow_flare",
+    "partial_rep",
+    "asymmetric",
+    "unknown_wrong"
+  ],
+  "total_windows": 123
+}

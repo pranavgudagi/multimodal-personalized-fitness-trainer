@@ -1,0 +1,31 @@
+.trainer-studio .studio-card {
+  --card-background-color: rgb(var(--trainer-panel));
+}
+
+.studio-label {
+  color: rgb(var(--trainer-accent));
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.studio-chart {
+  background-color: rgb(var(--trainer-panel-alt));
+  background-image: linear-gradient(rgb(var(--trainer-line) / 0.8) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--trainer-line) / 0.8) 1px, transparent 1px);
+  background-size: 20% 25%;
+}
+.studio-preview { width: min(100%, 72svh); margin-inline: auto; }
+@media (max-width: 767px) {
+  .studio-preview { width: min(100%, 32svh); }
+  .trainer-studio .studio-card { --card-padding: 10px; }
+  .trainer-studio [aria-labelledby="emg-heading"] .my-3 { margin-block: 4px; }
+  @media (max-height: 700px) {
+    .studio-preview { width: min(100%, 24svh); }
+  }
+  .trainer-studio .studio-chart { height: clamp(38px, 7svh, 64px); }
+  .trainer-studio [aria-labelledby="emg-heading"] .mt-5,
+  .trainer-studio [aria-labelledby="emg-heading"] .mt-4 { margin-top: 4px; }
+  .trainer-studio [aria-labelledby="emg-heading"] .text-3xl { font-size: 1.2rem; line-height: 1.4; }
+}
